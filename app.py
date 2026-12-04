@@ -7,3 +7,6 @@ app = Flask(__name__)
 def health():
     return {"status": "ok"}
 
+@app.get("/students")
+def list_students():
+    return [{"id": 1, "name": "Sample Student"}]
